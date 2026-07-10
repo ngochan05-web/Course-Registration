@@ -1,0 +1,8 @@
+/workspaces/Course-Registration/src/main/java/controller/LoginServlet.java
+/workspaces/Course-Registration/src/main/java/controller/RegistrationServlet.java
+/workspaces/Course-Registration/src/main/java/dao/UserDAO.java
+/workspaces/Course-Registration/src/main/java/controller/RegisterServlet.java
+/workspaces/Course-Registration/src/main/java/dao/RegistrationDAO.java
+/workspaces/Course-Registration/src/main/java/util/PasswordUtil.java
+/workspaces/Course-Registration/src/main/java/model/Registration.java
+/workspaces/Course-Registration/src/main/java/util/DBConnection.java
